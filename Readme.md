@@ -49,22 +49,14 @@ Project Workflow
 - Interactive visualizations and filters
 
 Key Project Outcomes
-- Analyzed 62,884 retail records across 36 columns, combining data from 5 source CSV files.
-- Calculated an overall sales value of approximately $55.76 million using the project's sales calculation.
-- Evaluated sales performance across product categories, brands, regions, stores, and sales channels.
-- Analyzed customer purchasing patterns and customer contributions to sales performance.
-- Used Python for data cleaning, exploratory data analysis, and visualization.
-- Used MySQL to perform business-focused sales, product, and customer analysis.
-- Developed interactive Power BI dashboards to monitor sales performance and customer-related KPIs.
-- Converted raw retail data into actionable business insights to support sales analysis and business decision-making.
+- Analyzed $55.76M in retail sales (198K units, 15.2K+ customers, and 67 stores) across 8 categories using Python, MySQL, and a 4-    page Power BI dashboard.
+- Showed that the US drives $30M (~54%) of revenue and Computers generate $19.3M (~35%) in sales.
+- Found that Music/Movies (60.98%) and Cameras (60.12%) achieve the highest gross margins against an overall margin of 58.58%.
+- Identified an older buyer skew (average age 57.8; 4.9K aged 70+ vs. 1.2K aged 20–29) and a 98.5% reliance on physical stores.
 
 Business Recommendations
-- Focus on high-performing products and categories while reviewing underperforming products.
-- Identify regional growth opportunities and optimize sales and marketing efforts.
-- Use historical sales trends to improve inventory planning and stock availability.
-- Develop targeted promotional strategies based on customer purchasing patterns.
-- Evaluate online and offline channel performance to identify opportunities for improvement.
-- Monitor key business KPIs through Power BI dashboards to support informed decision-making.
+- Run targeted digital campaigns to capture younger shoppers (aged 20–29).
+- Balance channel and demographic growth across digital and physical touchpoints.
 
 Author
 Pranit Ramesh Sawant
