@@ -49,7 +49,7 @@ The project uses Python, MySQL, and Power BI to explore sales data, identify bus
 - Interactive visualizations and filters
 
 ## Key Project Outcomes
-- Analyzed $55.76M in retail sales (198K units, 15.2K+ customers, and 67 stores) across 8 categories using Python, MySQL, and a       4-page Power BI dashboard.
+- Analyzed $55.76M in retail sales (198K units, 15.2K+ customers, and 67 stores) across 8 categories using Python, MySQL, and a 4-page Power BI dashboard.
 - Showed that the US drives $30M (~54%) of revenue and Computers generate $19.3M (~35%) in sales.
 - Found that Music/Movies (60.98%) and Cameras (60.12%) achieve the highest gross margins against an overall margin of 58.58%.
 - Identified an older buyer skew (average age 57.8; 4.9K aged 70+ vs. 1.2K aged 20–29) and a 98.5% reliance on physical stores.
@@ -59,5 +59,5 @@ The project uses Python, MySQL, and Power BI to explore sales data, identify bus
 - Balance channel and demographic growth across digital and physical touchpoints.
 
 ## Author
-Pranit Ramesh Sawant
+Pranit Ramesh Sawant  
 Aspiring Data Analyst | Python | SQL | Power BI
